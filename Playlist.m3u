@@ -1,0 +1,8 @@
+#EXTM3U
+#DATE:- Sunday 27th of July 2025 10:26:49 AM
+
+#EXTINF:-1 tvg-id="475241" tvg-logo="http://tv.max4k.us/stalker_portal/misc/logos/320/71914.png" group-title="ENGLISH | NEWS",FEEDBACK | 4K
+http://workingiptv-rkdy.wasmer.app/play.php?id=475241
+
+#EXTINF:-1 tvg-id="5624" tvg-logo="http://tv.max4k.us/stalker_portal/misc/logos/320/5624.png" group-title="ENGLISH | NEWS",AL JAZEERA
+http://workingiptv-rkdy.wasmer.app/play.php?id=5624
